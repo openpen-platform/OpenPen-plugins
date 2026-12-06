@@ -1,0 +1,15 @@
+{
+  "id": "@shisan12323/giky-crop-review",
+  "scope": "shisan12323",
+  "name": "giky-crop-review",
+  "ownerId": 175519644,
+  "ownerLogin": "shisan12323",
+  "ownerType": "User",
+  "description": "Checks which annotated regions survive centered crops for different media delivery sizes.",
+  "minAppVersion": "1.7.0",
+  "repo": "https://github.com/shisan12323/giky-crop-review",
+  "latestVersion": "0.1.0",
+  "releaseUrl": "https://github.com/shisan12323/giky-crop-review/releases/download/v0.1.0/shisan12323-giky-crop-review-0.1.0.zip",
+  "sha256": "b1338e12c3279b9efdd3c9e395d7ce1b817162eaca73cbaed318db4280b6a203",
+  "state": "active"
+}
