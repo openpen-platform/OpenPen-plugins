@@ -6,6 +6,10 @@
   "ownerLogin": "shisan12323",
   "ownerType": "User",
   "description": "Checks which annotated regions survive centered crops for different media delivery sizes.",
+  "descriptionLocalized": {
+    "zh-Hant": "比較不同交付畫幅的置中裁切，找出會遭裁切或超過安全邊界的標註區域。",
+    "zh-Hans": "比较多个交付画幅的居中裁切，找出会被裁掉或越过安全边距的标注区域。"
+  },
   "minAppVersion": "1.7.0",
   "repo": "https://github.com/shisan12323/giky-crop-review",
   "latestVersion": "0.1.0",
